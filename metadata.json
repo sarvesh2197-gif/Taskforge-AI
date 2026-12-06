@@ -1,0 +1,6 @@
+{
+  "name": "TaskForge AI",
+  "description": "From Existing Codebases to Verified Coding Challenges — inspect public Python GitHub repositories, generate grounded coding challenges, reference solutions, pytest suites, and artifact validation reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
